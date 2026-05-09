@@ -1,0 +1,1 @@
+The Ration Management System is a web-based project developed to manage ration distribution easily and efficiently. It helps in managing users, ration stock, shopkeepers, and transactions digitally. The system reduces manual work and provides fast, secure, and transparent ration services.
